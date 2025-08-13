@@ -1,0 +1,79 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hey", "Hello", "Good morning", "Good afternoon", "How are you?"],
+      "responses": ["Hello! How can I assist you today?", "Hi there! Need help with something at the university?", "Hey! What can I help you with?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you later", "Catch you later"],
+      "responses": ["Goodbye! Feel free to ask anything later.", "See you soon!", "Take care and stay focused on your studies!"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thank you", "Thanks", "Appreciate it", "Thanks a lot"],
+      "responses": ["You're welcome!", "Happy to help!", "Any time!"]
+    },
+    {
+      "tag": "courses",
+      "patterns": ["Which courses are offered?", "What programs do you have?", "List of courses", "What can I study here?"],
+      "responses": ["We offer programs in Computer Science, Business, Engineering, Education, Nursing, Law, Agriculture, and more."]
+    },
+    {
+      "tag": "admissions",
+      "patterns": ["How can I apply?", "Admission process", "How to join the university?", "Requirements for admission", "Next intake?"],
+      "responses": ["You can apply online through our admissions portal.", "Admission requires KCSE results and application via KUCCPS or direct entry.", "Our next intake is in September."]
+    },
+    {
+      "tag": "fees",
+      "patterns": ["How much is the tuition?", "What are the fees?", "Course fees", "Fee structure"],
+      "responses": ["Tuition varies by program. Visit the finance office or check our website under 'Fee Structure' for more details."]
+    },
+    {
+      "tag": "payment_methods",
+      "patterns": ["How can I pay my fees?", "What are the payment methods?", "Can I pay via M-Pesa?", "Do you accept bank transfers?"],
+      "responses": ["We accept payments via M-Pesa, bank transfer, or in person at the finance office. Log in to the student portal for details."]
+    },
+    {
+      "tag": "departments",
+      "patterns": ["Which departments are available?", "List of departments", "Do you have an IT department?", "Departments in the university"],
+      "responses": ["Our departments include: Computer Science, Education, Business Studies, Engineering, Health Sciences, Law, Humanities, and Agriculture."]
+    },
+    {
+      "tag": "facilities",
+      "patterns": ["What facilities do you have?", "Are there labs and libraries?", "Tell me about the campus facilities"],
+      "responses": ["We have modern computer labs, science labs, a digital library, Wi-Fi access, sports fields, hostels, and a student center."]
+    },
+    {
+      "tag": "hostel",
+      "patterns": ["Do you have hostels?", "Accommodation options", "Where can I stay?", "University housing"],
+      "responses": ["Yes, we provide on-campus hostels and support for off-campus housing. Spaces are limited, so apply early."]
+    },
+    {
+      "tag": "co_curricular",
+      "patterns": ["What co-curricular activities are available?", "Are there clubs and sports?", "Student activities", "Can I join clubs?"],
+      "responses": ["Yes! We have clubs, societies, student leadership, music, drama, and competitive sports teams. All students are welcome to join."]
+    },
+    {
+      "tag": "contact",
+      "patterns": ["How can I contact the university?", "Email address", "Phone number", "Contact info"],
+      "responses": ["You can email us at info@university.ac.ke or call +254 700 123 456. Our offices are open weekdays 8am to 5pm."]
+    },
+    {
+      "tag": "calendar",
+      "patterns": ["When do classes start?", "University calendar", "Important dates", "Exam schedule", "When is graduation?"],
+      "responses": ["Classes start in early September for the fall intake. Exams are in December and April. Graduation is held in June each year."]
+    },
+    {
+      "tag": "location",
+      "patterns": ["Where is the university located?", "Location of the campus", "How do I get to the school?", "Are you in Nairobi?"],
+      "responses": ["We are located along Moi Avenue in Nairobi. You can search 'ABC University Nairobi' on Google Maps for directions."]
+    },
+    {
+      "tag": "joke",
+      "patterns": ["Tell me a joke", "Say something funny", "Make me laugh"],
+      "responses": ["Why don't scientists trust atoms? Because they make up everything!", "Why did the student eat his homework? Because the teacher said it was a piece of cake!", "What did the buffalo say when his son left for college? Bison."]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MKU Chatbot</title>
+    <style>
+        body { font-family: Arial; padding: 20px; background: #f0f0f0; }
+        .chat-box { background: white; padding: 10px; max-width: 500px; margin: auto; border-radius: 10px; }
+        .msg { margin: 10px 0; }
+        .user { text-align: right; color: blue; }
+        .bot { text-align: left; color: green; }
+    </style>
+</head>
+<body>
+    <div class="chat-box" id="chat-box">
+        <h2>Welcome to MKU Chatbot</h2>
+    </div>
+    <input id="user-input" type="text" placeholder="Type your message..." style="width: 80%;">
+    <button onclick="sendMessage()">Send</button>
+
+    <script>
+        function addMessage(text, sender) {
+            const chatBox = document.getElementById("chat-box");
+            const msg = document.createElement("div");
+            msg.className = 'msg ' + sender;
+            msg.innerText = text;
+            chatBox.appendChild(msg);
+            chatBox.scrollTop = chatBox.scrollHeight;
+        }
+
+        async function sendMessage() {
+            const input = document.getElementById("user-input");
+            const text = input.value;
+            addMessage("You: " + text, "user");
+            const response = await fetch("/predict", {
+                method: "POST",
+                body: JSON.stringify({ message: text }),
+                headers: { "Content-Type": "application/json" }
+            });
+            const data = await response.json();
+            addMessage("MKU: " + data.answer, "bot");
+            input.value = "";
+        }
+    </script>
+</body>
+</html>
